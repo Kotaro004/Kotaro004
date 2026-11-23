@@ -2,9 +2,9 @@
 
 ### Junior Web Developer | JavaScript · HTML · CSS · Python
 
-I’m a junior web developer based in Barcelona, Spain, focused on building responsive web applications, digital solutions and AI-powered systems.
+Junior web developer based in Barcelona, focused on building responsive web applications and practical digital solutions, with additional experience integrating AI-powered services.
 
-I enjoy developing practical projects, exploring new technologies and improving my software development skills through hands-on experience.
+I build and document hands-on projects, from frontend interfaces to Python-based applications.
 
 ## Technical Skills
 
@@ -17,7 +17,7 @@ I enjoy developing practical projects, exploring new technologies and improving 
 
 ## Featured Projects
 
-### MONARCH CORP.
+### [MONARCH CORP.](https://github.com/Kotaro004/MONARCH-CORP)
 
 **AI Automation & Digital Systems**
 
@@ -29,22 +29,22 @@ A bilingual, responsive website concept for an AI automation studio.
 - Lead qualification questionnaire.
 - Interactive workflow demonstration.
 
-[View MONARCH-CORP Repository](https://github.com/Kotaro004/MONARCH-CORP.)
+[View source code](https://github.com/Kotaro004/MONARCH-CORP)
 
-### Raphael AI
+### [Raphael AI](https://github.com/Kotaro004/Raphael-AI)
 
 **Python · Flask · Anthropic API**
 
-A self-hostable AI assistant featuring persistent memory and conversational capabilities.
+A self-hostable AI chat application with persistent memory and conversational capabilities.
 
 - Owner authentication.
 - Conversation history.
 - Persistent memory management.
 - Web search integration.
-- File attachments.
+- Temporary file attachments.
 - Automated tests and security documentation.
 
-[View Raphael AI Repository](https://github.com/Kotaro004/Raphael-AI-V2)
+[View source code](https://github.com/Kotaro004/Raphael-AI)
 
 ## Portfolio
 
@@ -60,4 +60,4 @@ Explore my work and projects:
 
 ---
 
-*Currently interested in Junior Web Developer opportunities and freelance projects.*
+*Open to Junior Web Developer opportunities and freelance projects.*
