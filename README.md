@@ -18,6 +18,14 @@ Open to Junior Web Developer opportunities — immediate availability, Barcelona
 
 ## Featured Projects
 
+### [Sendera](https://github.com/Kotaro004/sendera-public)
+
+**TypeScript · Node.js · React · PostgreSQL · Prisma · JWT**
+
+Hiking and meetup platform for Barcelona and Catalunya, deployed to production. Authentication with roles, meetups with transactional capacity control and automatic waitlist promotion, favourites and ratings, text search, notifications, attendance confirmation and an admin panel. Routes include an interactive map, guides, metrics, photos and weather, in Spanish and Catalan.
+
+- Live demo: [sendera-q61e.onrender.com](https://sendera-q61e.onrender.com)
+
 ### [Invoice SaaS](https://github.com/Kotaro004/invoice-saas-public)
 
 **TypeScript · Next.js · React · PostgreSQL · Prisma · Stripe**
