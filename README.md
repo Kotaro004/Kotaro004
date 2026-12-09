@@ -1,50 +1,60 @@
 # Boris Mitkov
 
-### Junior Web Developer | JavaScript · HTML · CSS · Python
+### Junior Web Developer | Front-End · React · TypeScript · Node.js
 
-Junior web developer based in Barcelona, focused on building responsive web applications and practical digital solutions, with additional experience integrating AI-powered services.
+Junior web developer based in Barcelona, focused on building responsive web applications and practical digital solutions, from frontend interfaces to full-stack projects with real backends and tests. I use AI tools to support development and Vercel, Cloudflare and Render for deployment.
 
-I build and document hands-on projects, from frontend interfaces to Python-based applications.
+Open to Junior Web Developer opportunities — immediate availability, Barcelona and remote.
 
 ## Technical Skills
 
 | Area | Technologies |
 |---|---|
-| Frontend | HTML5, CSS3, JavaScript |
-| Backend | Python, Flask |
-| AI Integration | Anthropic API |
-| Tools & Deployment | Git, GitHub, Cloudflare, Vercel |
+| Frontend | HTML5, CSS3, JavaScript, React, TypeScript |
+| Backend | Node.js, Python, Flask, TypeScript |
+| Data | PostgreSQL, Prisma, SQLite |
+| Tools & Deployment | Git, GitHub, Vercel, Cloudflare, Render, Docker, Vitest |
+| AI | AI-assisted development, Anthropic API |
 
 ## Featured Projects
 
-### [MONARCH CORP.](https://github.com/Kotaro004/MONARCH-CORP)
+### [Invoice SaaS](https://github.com/Kotaro004/invoice-saas-public)
 
-**AI Automation & Digital Systems**
+**TypeScript · Next.js · React · PostgreSQL · Prisma · Stripe**
 
-A bilingual, responsive website concept for an AI automation studio.
+Multi-company SaaS platform to manage clients, products, quotes and invoices, with authentication, data isolation by organisation, document generation and subscription billing.
 
-- Responsive web design.
-- Spanish and English interfaces.
-- Interactive ROI calculator.
-- Lead qualification questionnaire.
-- Interactive workflow demonstration.
+- Audited and hardened in Dec 2026: fixed the broken Pro checkout, duplicate subscriptions and duplicate invoice emails, Stripe webhooks and quote conversion; 123/123 tests.
 
-[View source code](https://github.com/Kotaro004/MONARCH-CORP)
+### [WeatherFlow](https://github.com/Kotaro004/weatherflow)
 
-### [Raphael AI](https://github.com/Kotaro004/Raphael-AI)
+**React · Open-Meteo**
+
+Responsive weather application with current conditions, hourly and 7-day forecasts, city search, geolocation, favourites and unit and theme switching.
+
+### [HookRelay](https://github.com/Kotaro004/hookrelay-public)
+
+**TypeScript · Open Source**
+
+Reliable outbound webhook delivery infrastructure with multi-tenant isolation, HMAC-SHA256 signing, retries with backoff, a dead-letter queue and delivery replay.
+
+### [Raphael AI V2](https://github.com/Kotaro004/Raphael-AI)
 
 **Python · Flask · Anthropic API**
 
-A self-hostable AI chat application with persistent memory and conversational capabilities.
+Product concept and interface design for a self-hosted AI chat application, with conversation history, persistent memory and file attachments. Technical implementation mainly AI-assisted.
 
-- Owner authentication.
-- Conversation history.
-- Persistent memory management.
-- Web search integration.
-- Temporary file attachments.
-- Automated tests and security documentation.
+### [Monarch Corp.](https://github.com/Kotaro004/MONARCH-CORP)
 
-[View source code](https://github.com/Kotaro004/Raphael-AI)
+**Digital Brand · AI Automation**
+
+Brand and web presence for a digital brand focused on digital solutions, automation and artificial intelligence. [monarchcorp.es](https://monarchcorp.es)
+
+### [Binbi — BI END BI 2024](https://binbi.space)
+
+**Corporate Website · Bulgaria**
+
+Design, development, publishing and technical configuration of the corporate website for BI END BI 2024 EOOD, a construction company in Stara Zagora, Bulgaria.
 
 ## Portfolio
 
@@ -55,9 +65,10 @@ Explore my work and projects:
 ## Contact
 
 - Portfolio: https://www.borismitkov.com
+- LinkedIn: https://www.linkedin.com/in/boris-mitkov-268213383
 - GitHub: https://github.com/Kotaro004
 - Email: hello@borismitkov.com
 
 ---
 
-*Open to Junior Web Developer opportunities and freelance projects.*
+*Open to Junior Web Developer opportunities and freelance projects. Build with intent.*
