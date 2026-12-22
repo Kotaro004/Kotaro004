@@ -64,6 +64,18 @@ Brand and web presence for a digital brand focused on digital solutions, automat
 
 Design, development, publishing and technical configuration of the corporate website for BI END BI 2024 EOOD, a construction company in Stara Zagora, Bulgaria.
 
+### Salobre
+
+**Restaurant Website · Concept Project**
+
+Website for a fictional restaurant with rooms in Cadaqués, with video, scroll animations, a menu synchronised with photos and a booking demo. Developed with AI assistance and stock material.
+
+### Velora
+
+**Product Website · Concept Project**
+
+Website for a fictional sunglasses brand, with a hero that zooms into the lens reflection on scroll, a 3D configurator, a collection of eight models and a shopping demo. Developed with AI assistance, with 3D sunglasses and an AI-generated person.
+
 ## Portfolio
 
 Explore my work and projects:
